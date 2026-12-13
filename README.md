@@ -82,7 +82,7 @@ images/    screenshots of the dashboard and of the story
 README.md
 ```
 
-The Tableau workbook is not included because it contains a path on a personal computer; use the links above to explore it.
+The Tableau workbook is not included, use the links above to explore it.
 
 ## Author
 
